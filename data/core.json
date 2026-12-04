@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:59:11.622Z",
+  "updatedAt": "2026-12-04T05:35:41.387Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -204,9 +204,9 @@
       "doi": "10.1162/tacl_a_00461",
       "arxivId": "2105.13626",
       "pdf": "https://doi.org/10.1162/tacl_a_00461",
-      "citationCount": 862,
+      "citationCount": 865,
       "referenceCount": 68,
-      "influentialCitationCount": 111,
+      "influentialCitationCount": 112,
       "source": "https://www.semanticscholar.org/paper/1006d191e9eb5b4dbc35fc0bb389328ddc75cba7",
       "addedAt": "2026-09-12",
       "score": 100
@@ -321,7 +321,7 @@
       "pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00448/1985933/tacl_a_00448.pdf",
       "citationCount": 367,
       "referenceCount": 84,
-      "influentialCitationCount": 53,
+      "influentialCitationCount": 54,
       "source": "https://www.semanticscholar.org/paper/969287b8a96e242793b11f0dbb99ec341228106f",
       "addedAt": "2026-09-12",
       "score": 90.47619047619048
@@ -481,9 +481,9 @@
       "doi": "10.48550/arXiv.2112.10508",
       "arxivId": "2112.10508",
       "pdf": null,
-      "citationCount": 259,
+      "citationCount": 260,
       "referenceCount": 200,
-      "influentialCitationCount": 9,
+      "influentialCitationCount": 10,
       "source": "https://www.semanticscholar.org/paper/d617f51833860dc50d202af7f80be71304b2e994",
       "addedAt": "2026-09-12",
       "score": 63.49206349206349
@@ -1014,7 +1014,7 @@
       "doi": "10.18653/v1/2020.findings-emnlp.352",
       "arxivId": null,
       "pdf": "https://www.aclweb.org/anthology/2020.findings-emnlp.352.pdf",
-      "citationCount": 104,
+      "citationCount": 105,
       "referenceCount": 32,
       "influentialCitationCount": 11,
       "source": "https://www.semanticscholar.org/paper/5e788c833321b12671206b96a438c0e5b1202027",
@@ -2831,7 +2831,7 @@
       "doi": "10.18653/v1/P18-1007",
       "arxivId": "1804.10959",
       "pdf": "https://www.aclweb.org/anthology/P18-1007.pdf",
-      "citationCount": 1502,
+      "citationCount": 1503,
       "referenceCount": 36,
       "influentialCitationCount": 167,
       "source": "https://arxiv.org/abs/1804.10959",
@@ -2946,7 +2946,7 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9392,
+      "citationCount": 9404,
       "referenceCount": 40,
       "influentialCitationCount": 1117,
       "source": "https://arxiv.org/abs/1508.07909",
@@ -3050,9 +3050,9 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4532,
+      "citationCount": 4540,
       "referenceCount": 16,
-      "influentialCitationCount": 284,
+      "influentialCitationCount": 285,
       "source": "https://arxiv.org/abs/1808.06226",
       "addedAt": "2026-09-14",
       "score": 46.03174603174603
@@ -3559,11 +3559,11 @@
         "KU Leuven"
       ],
       "year": 2026,
-      "venue": null,
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
       "publicationDate": "2026-08-31",
       "summary": "These metrics and case study offer empirical observations that could help inform data selection and script adaptation choices when working with pixel-based models in similar low-resource settings.",
       "url": "https://www.semanticscholar.org/paper/57bb68920ac6cb78f64a888fe809aed7e4d77865",
-      "doi": null,
+      "doi": "10.48550/arXiv.2608.30541",
       "arxivId": "2608.30541",
       "pdf": null,
       "citationCount": 1,
@@ -4247,9 +4247,9 @@
       "doi": "10.48550/arXiv.2608.26449",
       "arxivId": "2608.26449",
       "pdf": null,
-      "citationCount": 4,
+      "citationCount": 5,
       "referenceCount": 31,
-      "influentialCitationCount": 0,
+      "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2608.26449",
       "addedAt": "2026-09-23",
       "score": 7.936507936507936
@@ -4690,7 +4690,9 @@
           "authorId": "2287933541"
         }
       ],
-      "affiliations": [],
+      "affiliations": [
+        "Kensho Technologies"
+      ],
       "year": 2026,
       "venue": "arXiv.org",
       "publicationDate": "2026-07-25",
