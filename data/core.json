@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:35:41.387Z",
+  "updatedAt": "2026-12-05T13:28:44.095Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -1625,7 +1625,7 @@
       "doi": "10.48550/arXiv.2301.10472",
       "arxivId": "2301.10472",
       "pdf": "http://arxiv.org/pdf/2301.10472",
-      "citationCount": 136,
+      "citationCount": 137,
       "referenceCount": 37,
       "influentialCitationCount": 11,
       "source": "https://www.semanticscholar.org/paper/69b8db33a7ea7366e48c465b6f35a8d7f8f1a3b5",
@@ -2946,9 +2946,9 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9404,
+      "citationCount": 9408,
       "referenceCount": 40,
-      "influentialCitationCount": 1117,
+      "influentialCitationCount": 1116,
       "source": "https://arxiv.org/abs/1508.07909",
       "addedAt": "2026-09-14",
       "score": 69.84126984126983
@@ -3050,7 +3050,7 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4540,
+      "citationCount": 4541,
       "referenceCount": 16,
       "influentialCitationCount": 285,
       "source": "https://arxiv.org/abs/1808.06226",
