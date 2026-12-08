@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:42:12.339Z",
+  "updatedAt": "2026-12-08T15:39:58.045Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -244,7 +244,7 @@
       "doi": "10.18653/v1/2021.naacl-main.90",
       "arxivId": "2104.05700",
       "pdf": "https://aclanthology.org/2021.naacl-main.90.pdf",
-      "citationCount": 36,
+      "citationCount": 37,
       "referenceCount": 51,
       "influentialCitationCount": 4,
       "source": "https://www.semanticscholar.org/paper/3b34e79610e5acaba352def4323a59f6d531fac7",
@@ -481,7 +481,7 @@
       "doi": "10.48550/arXiv.2112.10508",
       "arxivId": "2112.10508",
       "pdf": null,
-      "citationCount": 260,
+      "citationCount": 261,
       "referenceCount": 200,
       "influentialCitationCount": 10,
       "source": "https://www.semanticscholar.org/paper/d617f51833860dc50d202af7f80be71304b2e994",
@@ -1987,11 +1987,11 @@
         "Preston Firestone",
         "Shubham Ugare",
         "Gagandeep Singh",
-        "S. Misailovic"
+        "Sasa Misailovic"
       ],
       "topAuthors": [
         {
-          "name": "S. Misailovic",
+          "name": "Sasa Misailovic",
           "hIndex": 32,
           "authorId": "1704478"
         },
@@ -2831,7 +2831,7 @@
       "doi": "10.18653/v1/P18-1007",
       "arxivId": "1804.10959",
       "pdf": "https://www.aclweb.org/anthology/P18-1007.pdf",
-      "citationCount": 1507,
+      "citationCount": 1509,
       "referenceCount": 36,
       "influentialCitationCount": 168,
       "source": "https://arxiv.org/abs/1804.10959",
@@ -2946,9 +2946,9 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9411,
+      "citationCount": 9419,
       "referenceCount": 40,
-      "influentialCitationCount": 1116,
+      "influentialCitationCount": 1117,
       "source": "https://arxiv.org/abs/1508.07909",
       "addedAt": "2026-09-14",
       "score": 69.84126984126983
@@ -3050,7 +3050,7 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4545,
+      "citationCount": 4549,
       "referenceCount": 16,
       "influentialCitationCount": 285,
       "source": "https://arxiv.org/abs/1808.06226",
@@ -4172,7 +4172,7 @@
       "doi": "10.18653/2026.babylm-main.46",
       "arxivId": "2609.01151",
       "pdf": "https://aclanthology.org/2026.babylm-main.46.pdf",
-      "citationCount": 0,
+      "citationCount": 1,
       "referenceCount": 38,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2609.01151",
