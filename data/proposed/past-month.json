@@ -1,26 +1,31 @@
 {
   "window": "past month",
-  "proposedAt": "2026-09-23T14:54:11.490Z",
+  "proposedAt": "2026-12-11T21:05:42.408Z",
   "papers": [
     {
-      "id": "094a34f5d91455b67cb65da477912b76fcf92aab",
-      "link": "https://arxiv.org/abs/2609.05022",
-      "title": "MoirfEolas and Cr\\'iochScore: Developing Resources for and the Evaluation of Tokenization Alignment with Irish Morphology"
+      "id": "3167caac0b7596e98e4f8379703e44efc5935412",
+      "link": "https://arxiv.org/abs/2611.39274",
+      "title": "Retokenization Reveals the Gap Between Semantics and Behavior"
     },
     {
-      "id": "eeec59a39c5ed0d7d65b07cccaaba87c1e36cfe4",
-      "link": "https://arxiv.org/abs/2609.01151",
-      "title": "Subword Segmental BabyLMs: Learning to Tokenise for Sample-Efficient Pretraining"
+      "id": "87f794f412cf59404c3ecac363a88cd0b5cb198e",
+      "link": "https://arxiv.org/abs/2611.34938",
+      "title": "Tokenisation is not in APX"
     },
     {
-      "id": "6bc2b78827134ed7c62321b4e18f026f2ec7691f",
-      "link": "https://arxiv.org/abs/2608.27658",
-      "title": "When Tokenizers Fail: Byte-Level Chunking for Zero-Shot Transfer to Low-Resource Languages"
+      "id": "605f208beb28c732f0ab3851df32aebf3d540528",
+      "link": "https://arxiv.org/abs/2611.31790",
+      "title": "Byte Patches versus BPE at Matched Data: A Matched-Twin Comparison at 350M Parameters"
     },
     {
-      "id": "ddfe9c9bb77816ab10d60001636ddd32ab4e0ef8",
-      "link": "https://arxiv.org/abs/2608.26449",
-      "title": "Vowel Signs Are Not Letters: A Pre-tokenization Ceiling on Multilingual Tokenizer Fertility"
+      "id": "2acfec60c54379a8d3fb99a885b78e708baffcf3",
+      "link": "https://arxiv.org/abs/2611.27083",
+      "title": "How Far Does Lossless Re-tokenization Move an RLVR Update?"
+    },
+    {
+      "id": "29cdc913e842ca3f9bb50e31ac8ef7934a33ed53",
+      "link": "https://arxiv.org/abs/2611.27506",
+      "title": "How Many Bytes Has a BPE Model Seen? Estimating Byte-Token Exposure in Pretraining from Corpus Statistics and Embedding Norms"
     }
   ]
 }
