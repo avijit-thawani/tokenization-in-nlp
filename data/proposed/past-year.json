@@ -1,0 +1,56 @@
+{
+  "window": "past year",
+  "proposedAt": "2026-12-11T21:05:45.632Z",
+  "papers": [
+    {
+      "id": "49b89ee435d4e83d8db70bcfed8f7e03713137b5",
+      "link": "https://arxiv.org/abs/2610.22071",
+      "title": "The Right Byte First: How UTF-16 Helps Multilingual Boundary Prediction"
+    },
+    {
+      "id": "14dd3ed9484ee7722c89821b01ec03f48f5900e9",
+      "link": "https://arxiv.org/abs/2611.04215",
+      "title": "Tokenizer Myths and Where To Find Them"
+    },
+    {
+      "id": "d1665870cc6e01e381dcefc1a9f0977c06de6036",
+      "link": "https://arxiv.org/abs/2611.11027",
+      "title": "MoTo: Mixture of Tokenizers Towards Fair Multilingual Language Modeling"
+    },
+    {
+      "id": "7eecc270108272dd16345fc7ec2dc84079bedbf0",
+      "link": "https://arxiv.org/abs/2610.05978",
+      "title": "Byte Language Models: Scaling, Emergent Abstractions, and Information Allocation"
+    },
+    {
+      "id": "3c44e6c251b48211297ebea3a10dc92b4c1be354",
+      "link": "https://arxiv.org/abs/2610.22100",
+      "title": "When the next byte's type is fixed: why entropy patching skips computed values under tight budgets"
+    },
+    {
+      "id": "4929f866efd5ed1ec540ec0f654fdb0f0aa1ae2b",
+      "link": "https://arxiv.org/abs/2610.12144",
+      "title": "Language-Specific Effects of Tokenizer Choice in Multilingual Language Models"
+    },
+    {
+      "id": "2ff3e984b7b3393a3a8709d8d88a6e89d72f915d",
+      "link": "https://doi.org/10.48550/arXiv.2610.22100",
+      "title": "Patch where the text is new: a compression view of where byte-level models should spend compute"
+    },
+    {
+      "id": "56d4bfc53bb2c26aec66634a908b3e81fcfdaab2",
+      "link": "https://arxiv.org/abs/2611.14459",
+      "title": "When does text encoding matter for language modeling?"
+    },
+    {
+      "id": "f4e094fe1b1c37966b015b6d8312e99276a71cf0",
+      "link": "https://arxiv.org/abs/2609.35869",
+      "title": "The Price of Token Boundaries: Compression Certificates and Prediction"
+    },
+    {
+      "id": "64c823fa0dfd3a2ca609304f5a368f6bb2d90fa2",
+      "link": "https://doi.org/10.1038/s41586-026-11111-4",
+      "title": "Retrofitting language models to operate over bytes"
+    }
+  ]
+}

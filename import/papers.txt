@@ -92,3 +92,44 @@ Whose Tokenizer? An Empirical Review of When and How Much Tokenizer Choice Matte
 Are Non-BPE Tokenizers Ready to Improve LLM Numeracy?
 A Call for an Open Tokenizer Benchmark
 What Do We Talk About When We Talk About Tokenization?
+
+# --- past year ---
+# The Right Byte First: How UTF-16 Helps Multilingual Boundary Prediction
+#   Hyunsik Kim (h=1) · Samsung (South Korea) · 2026 · 0 citations · past year · cites 14 in your list
+https://arxiv.org/abs/2610.22071
+
+# Tokenizer Myths and Where To Find Them
+#   Rylan Schaeffer (h=24) · Stanford University · 2026 · 1 citations · past year · cites 18 in your list
+https://arxiv.org/abs/2611.04215
+
+# MoTo: Mixture of Tokenizers Towards Fair Multilingual Language Modeling
+#   Colin A. Raffel (h=69) · 2026 · 0 citations · past year · cites 13 in your list
+https://arxiv.org/abs/2611.11027
+
+# Byte Language Models: Scaling, Emergent Abstractions, and Information Allocation
+#   Qi Zhang (h=27) · East China Normal University · 2026 · 0 citations · past year · cites 8 in your list
+https://arxiv.org/abs/2610.05978
+
+# When the next byte's type is fixed: why entropy patching skips computed values under tight budgets
+#   Nicolás Vera Zúñiga (h=2) · 2026 · 1 citations · past year · cites 7 in your list
+https://arxiv.org/abs/2610.22100
+
+# Language-Specific Effects of Tokenizer Choice in Multilingual Language Models
+#   Antoine Bosselut (h=46) · EPFL · 2026 · 1 citations · past year · cites 8 in your list
+https://arxiv.org/abs/2610.12144
+
+# Patch where the text is new: a compression view of where byte-level models should spend compute
+#   Nicolás Vera Zúñiga (h=2) · 2026 · 0 citations · past year · cites 5 in your list
+https://doi.org/10.48550/arXiv.2610.22100
+
+# When does text encoding matter for language modeling?
+#   Terra Blevins (h=17) · University of Washington · 2026 · 0 citations · past year · cites 10 in your list
+https://arxiv.org/abs/2611.14459
+
+# The Price of Token Boundaries: Compression Certificates and Prediction
+#   Shu-Nian Chen (h=19) · Chinese University of Hong Kong, Shenzhen · 2026 · 0 citations · past year · cites 9 in your list
+https://arxiv.org/abs/2609.35869
+
+# Retrofitting language models to operate over bytes
+#   A. Korhonen (h=60) · Allen Institute for Artificial Intelligence · 2026 · 3 citations · past year · cites 9 in your list
+https://doi.org/10.1038/s41586-026-11111-4
