@@ -92,3 +92,44 @@ Whose Tokenizer? An Empirical Review of When and How Much Tokenizer Choice Matte
 Are Non-BPE Tokenizers Ready to Improve LLM Numeracy?
 A Call for an Open Tokenizer Benchmark
 What Do We Talk About When We Talk About Tokenization?
+
+# --- most connected ---
+# How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models
+#   Iryna Gurevych (h=88) · Cohere · 2020 · 555 citations · cited by 34 in your list
+https://arxiv.org/abs/2012.15613
+
+# BPE-Dropout: Simple and Effective Subword Regularization
+#   Elena Voita (h=16) · University of Edinburgh · 2019 · 374 citations · cited by 28 in your list
+https://arxiv.org/abs/1910.13267
+
+# Tokenization Is More Than Compression
+#   Yuval Pinter (h=21) · Ben-Gurion University of the Negev · 2024 · 142 citations · cited by 24 in your list
+https://arxiv.org/abs/2402.18376
+
+# Language Model Tokenizers Introduce Unfairness Between Languages
+#   P. Torr (h=118) · University of Oxford · 2023 · 368 citations · cited by 24 in your list
+https://arxiv.org/abs/2305.15425
+
+# Byte Latent Transformer: Patches Scale Better Than Tokens
+#   Ramakanth Pasunuru (h=29) · Meta FAIR Labs · 2024 · 224 citations · cited by 23 in your list
+https://arxiv.org/abs/2412.09871
+
+# Multi-view Subword Regularization
+#   Graham Neubig (h=96) · Cohere · 2021 · 60 citations · cited by 14 in your list
+https://arxiv.org/abs/2103.08490
+
+# Japanese and Korean voice search
+#   M. Schuster (h=22) · Google (United States) · 2012 · 1057 citations · cited by 29 in your list
+https://doi.org/10.1109/ICASSP.2012.6289079
+
+# SuperBPE: Space Travel for Language Models
+#   J. Hayase (h=18) · University of Washington · 2025 · 79 citations · cited by 18 in your list
+https://arxiv.org/abs/2503.13423
+
+# Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models
+#   Noah A. Smith (h=117) · University of Washington · 2023 · 323 citations · cited by 23 in your list
+https://arxiv.org/abs/2305.13707
+
+# A new algorithm for data compression
+#   Philip G. Gage (h=3) · 1994 · 1250 citations · cited by 30 in your list
+https://www.semanticscholar.org/paper/1aa9c0045f1fe8c79cce03c7c14ef4b4643a21f8
