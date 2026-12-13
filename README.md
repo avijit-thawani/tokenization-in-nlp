@@ -4,7 +4,7 @@
 
 A living survey of tokenization in NLP
 
-**127** in your list · **25** Recs · updated 2026-12-12
+**127** in your list · **25** Recs · updated 2026-12-13
 
 ## ✨ Recs
 
