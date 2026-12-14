@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:12:52.408Z",
+  "updatedAt": "2026-12-14T21:25:17.026Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -204,7 +204,7 @@
       "doi": "10.1162/tacl_a_00461",
       "arxivId": "2105.13626",
       "pdf": "https://doi.org/10.1162/tacl_a_00461",
-      "citationCount": 872,
+      "citationCount": 874,
       "referenceCount": 68,
       "influentialCitationCount": 112,
       "source": "https://www.semanticscholar.org/paper/1006d191e9eb5b4dbc35fc0bb389328ddc75cba7",
@@ -319,7 +319,7 @@
       "doi": "10.1162/tacl_a_00448",
       "arxivId": "2103.06874",
       "pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00448/1985933/tacl_a_00448.pdf",
-      "citationCount": 369,
+      "citationCount": 370,
       "referenceCount": 84,
       "influentialCitationCount": 54,
       "source": "https://www.semanticscholar.org/paper/969287b8a96e242793b11f0dbb99ec341228106f",
@@ -821,7 +821,7 @@
       "doi": "10.48550/arXiv.2110.08191",
       "arxivId": "2110.08191",
       "pdf": "http://arxiv.org/pdf/2110.08191",
-      "citationCount": 39,
+      "citationCount": 40,
       "referenceCount": 75,
       "influentialCitationCount": 2,
       "source": "https://www.semanticscholar.org/paper/f9f27e0f196e1b76caa44cf11aef7a40ca95b3f0",
@@ -1053,7 +1053,7 @@
       "doi": "10.18653/v1/2021.emnlp-main.576",
       "arxivId": "2104.08211",
       "pdf": "https://aclanthology.org/2021.emnlp-main.576.pdf",
-      "citationCount": 71,
+      "citationCount": 72,
       "referenceCount": 56,
       "influentialCitationCount": 5,
       "source": "https://www.semanticscholar.org/paper/5c3005e22e6fb218aa76fea49971f3f991993b32",
@@ -1203,7 +1203,7 @@
       "doi": "10.48550/arXiv.2206.02608",
       "arxivId": "2206.02608",
       "pdf": "http://arxiv.org/pdf/2206.02608",
-      "citationCount": 54,
+      "citationCount": 55,
       "referenceCount": 82,
       "influentialCitationCount": 3,
       "source": "https://www.semanticscholar.org/paper/9a1a9ae2fc2911f1f275702bef38aa8f79c86986",
@@ -2258,7 +2258,7 @@
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2603.10771",
       "addedAt": "2026-09-14",
-      "score": 12.698412698412698
+      "score": 9.523809523809524
     },
     {
       "id": "999cf59792831e0916e9fcc94d1a549b8dfeeb5f",
@@ -2588,7 +2588,7 @@
       "influentialCitationCount": 0,
       "source": "https://doi.org/10.18653/v1/2026.findings-acl.530",
       "addedAt": "2026-09-14",
-      "score": 9.523809523809524
+      "score": 7.936507936507936
     },
     {
       "id": "f7d3e59f013cbb5553c4699415dd72a87f348057",
@@ -2946,7 +2946,7 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9438,
+      "citationCount": 9441,
       "referenceCount": 40,
       "influentialCitationCount": 1118,
       "source": "https://arxiv.org/abs/1508.07909",
@@ -3430,7 +3430,7 @@
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2511.01380",
       "addedAt": "2026-09-14",
-      "score": 19.047619047619047
+      "score": 11.11111111111111
     },
     {
       "id": "66918630e4b20a5a34cf873f3a63331a2c1be42c",
@@ -3571,7 +3571,7 @@
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2608.30541",
       "addedAt": "2026-09-14",
-      "score": 12.698412698412698
+      "score": 0
     },
     {
       "id": "95462c2e9d2b2e6ee6ccc4a90965683e3fe92ee8",
@@ -3647,7 +3647,7 @@
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2608.25089",
       "addedAt": "2026-09-14",
-      "score": 7.936507936507936
+      "score": 0
     },
     {
       "id": "ff8b225aa2e937fd9ef76220e0722bbdb0b37aa9",
@@ -3913,7 +3913,7 @@
       "doi": "10.18653/v1/2023.emnlp-main.854",
       "arxivId": "2305.14280",
       "pdf": "https://aclanthology.org/2023.emnlp-main.854.pdf",
-      "citationCount": 29,
+      "citationCount": 30,
       "referenceCount": 45,
       "influentialCitationCount": 2,
       "source": "Multilingual Pixel Representations for Translation and Effective Cross-lingual Transfer",
@@ -4844,7 +4844,7 @@
       "doi": null,
       "arxivId": "2611.32525",
       "pdf": null,
-      "citationCount": 0,
+      "citationCount": 1,
       "referenceCount": 15,
       "influentialCitationCount": 0,
       "source": "What If Chinese Were Latinized? A Counterfactual Study of Script, Tokenization, and Language Modeling",
