@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:29:39.307Z",
+  "updatedAt": "2026-12-16T15:27:55.942Z",
   "recs": [
     {
       "id": "87f794f412cf59404c3ecac363a88cd0b5cb198e",
@@ -252,7 +252,7 @@
       "addedAt": "2026-12-16",
       "overlap": 3,
       "direction": "forward",
-      "score": 12.432493652563775,
+      "score": 12.432432679688853,
       "why": "past month · cites 3 in your list",
       "fromReferences": false,
       "freshWindow": "past month",
@@ -336,7 +336,7 @@
       "addedAt": "2026-12-16",
       "overlap": 18,
       "direction": "forward",
-      "score": 81.8712579748548,
+      "score": 81.87118847833776,
       "why": "past year · cites 18 in your list",
       "fromReferences": false,
       "freshWindow": "past year",
@@ -379,7 +379,7 @@
       "addedAt": "2026-12-16",
       "overlap": 13,
       "direction": "forward",
-      "score": 61.571398086059226,
+      "score": 61.57132586309111,
       "why": "past year · cites 13 in your list",
       "fromReferences": false,
       "freshWindow": "past year",
@@ -517,7 +517,7 @@
       "addedAt": "2026-12-16",
       "overlap": 9,
       "direction": "forward",
-      "score": 35.79608724170774,
+      "score": 35.79601833607889,
       "why": "past year · cites 9 in your list",
       "fromReferences": false,
       "freshWindow": "past year",

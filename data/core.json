@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:29:39.307Z",
+  "updatedAt": "2026-12-16T15:27:55.942Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -375,7 +375,7 @@
       "topAuthors": [
         {
           "name": "Masaaki Nagata",
-          "hIndex": 34,
+          "hIndex": 33,
           "authorId": "2364073"
         },
         {
@@ -1992,7 +1992,7 @@
       "topAuthors": [
         {
           "name": "Sasa Misailovic",
-          "hIndex": 32,
+          "hIndex": 33,
           "authorId": "1704478"
         },
         {
@@ -2926,7 +2926,7 @@
       "topAuthors": [
         {
           "name": "B. Haddow",
-          "hIndex": 47,
+          "hIndex": 46,
           "authorId": "2259100"
         },
         {
@@ -3050,7 +3050,7 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4565,
+      "citationCount": 4566,
       "referenceCount": 16,
       "influentialCitationCount": 287,
       "source": "https://arxiv.org/abs/1808.06226",
@@ -3299,12 +3299,12 @@
       "topAuthors": [
         {
           "name": "Ari Holtzman",
-          "hIndex": 13,
+          "hIndex": 14,
           "authorId": "2257034335"
         },
         {
           "name": "Rui-Yao Xu",
-          "hIndex": 7,
+          "hIndex": 8,
           "authorId": "2319451284"
         }
       ],
@@ -4054,7 +4054,7 @@
         },
         {
           "name": "Eric Villemonte de la Clergerie",
-          "hIndex": 26,
+          "hIndex": 27,
           "authorId": "1400417301"
         }
       ],
@@ -4272,7 +4272,7 @@
         },
         {
           "name": "Craig W. Schmidt",
-          "hIndex": 7,
+          "hIndex": 8,
           "authorId": "2287933541"
         }
       ],
@@ -4615,7 +4615,7 @@
         },
         {
           "name": "Marcel Dunaiski",
-          "hIndex": 10,
+          "hIndex": 11,
           "authorId": "2300800038"
         }
       ],
@@ -4686,7 +4686,7 @@
         },
         {
           "name": "Craig W. Schmidt",
-          "hIndex": 7,
+          "hIndex": 8,
           "authorId": "2287933541"
         }
       ],
