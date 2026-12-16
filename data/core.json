@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:25:17.026Z",
+  "updatedAt": "2026-12-16T00:29:39.307Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -20,7 +20,7 @@
         },
         {
           "name": "Elizabeth Salesky",
-          "hIndex": 26,
+          "hIndex": 27,
           "authorId": "3448427"
         }
       ],
@@ -204,7 +204,7 @@
       "doi": "10.1162/tacl_a_00461",
       "arxivId": "2105.13626",
       "pdf": "https://doi.org/10.1162/tacl_a_00461",
-      "citationCount": 874,
+      "citationCount": 875,
       "referenceCount": 68,
       "influentialCitationCount": 112,
       "source": "https://www.semanticscholar.org/paper/1006d191e9eb5b4dbc35fc0bb389328ddc75cba7",
@@ -421,7 +421,7 @@
         },
         {
           "name": "Pierre Zweigenbaum",
-          "hIndex": 40,
+          "hIndex": 41,
           "authorId": "3232546"
         }
       ],
@@ -556,7 +556,7 @@
       "doi": "10.1162/tacl_a_00560",
       "arxivId": "2106.00400",
       "pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00560/2102899/tacl_a_00560.pdf",
-      "citationCount": 19,
+      "citationCount": 20,
       "referenceCount": 61,
       "influentialCitationCount": 1,
       "source": "https://www.semanticscholar.org/paper/f332a615c33c69f54dfcb9a8b14f96e8b5725def",
@@ -584,7 +584,7 @@
         }
       ],
       "affiliations": [
-        "Inria",
+        "Inria Paris",
         "INRIA Paris"
       ],
       "year": 2021,
@@ -1037,7 +1037,7 @@
         },
         {
           "name": "Elizabeth Salesky",
-          "hIndex": 26,
+          "hIndex": 27,
           "authorId": "3448427"
         }
       ],
@@ -1070,7 +1070,7 @@
       "topAuthors": [
         {
           "name": "R. Sennrich",
-          "hIndex": 34,
+          "hIndex": 33,
           "authorId": "2066518243"
         },
         {
@@ -1299,7 +1299,7 @@
       "topAuthors": [
         {
           "name": "Gustavo Aguilar",
-          "hIndex": 16,
+          "hIndex": 14,
           "authorId": "46402847"
         },
         {
@@ -1625,7 +1625,7 @@
       "doi": "10.48550/arXiv.2301.10472",
       "arxivId": "2301.10472",
       "pdf": "http://arxiv.org/pdf/2301.10472",
-      "citationCount": 138,
+      "citationCount": 139,
       "referenceCount": 37,
       "influentialCitationCount": 11,
       "source": "https://www.semanticscholar.org/paper/69b8db33a7ea7366e48c465b6f35a8d7f8f1a3b5",
@@ -2163,7 +2163,7 @@
         },
         {
           "name": "Luke S. Zettlemoyer",
-          "hIndex": 8,
+          "hIndex": 7,
           "authorId": "2364685144"
         }
       ],
@@ -2196,7 +2196,7 @@
       "topAuthors": [
         {
           "name": "Dan Jurafsky",
-          "hIndex": 121,
+          "hIndex": 122,
           "authorId": "1746807"
         },
         {
@@ -2422,14 +2422,14 @@
       ],
       "topAuthors": [
         {
+          "name": "Bo Peng",
+          "hIndex": 6,
+          "authorId": "2405641662"
+        },
+        {
           "name": "Jeffrey Quesnelle",
           "hIndex": 6,
           "authorId": "31964220"
-        },
-        {
-          "name": "Bo Peng",
-          "hIndex": 5,
-          "authorId": "2405641662"
         }
       ],
       "affiliations": [],
@@ -2831,7 +2831,7 @@
       "doi": "10.18653/v1/P18-1007",
       "arxivId": "1804.10959",
       "pdf": "https://www.aclweb.org/anthology/P18-1007.pdf",
-      "citationCount": 1514,
+      "citationCount": 1515,
       "referenceCount": 36,
       "influentialCitationCount": 169,
       "source": "https://arxiv.org/abs/1804.10959",
@@ -2946,7 +2946,7 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9441,
+      "citationCount": 9445,
       "referenceCount": 40,
       "influentialCitationCount": 1118,
       "source": "https://arxiv.org/abs/1508.07909",
@@ -3050,7 +3050,7 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4566,
+      "citationCount": 4565,
       "referenceCount": 16,
       "influentialCitationCount": 287,
       "source": "https://arxiv.org/abs/1808.06226",
@@ -3103,14 +3103,14 @@
       ],
       "topAuthors": [
         {
+          "name": "Bo Peng",
+          "hIndex": 6,
+          "authorId": "2405641662"
+        },
+        {
           "name": "Jeffrey Quesnelle",
           "hIndex": 6,
           "authorId": "31964220"
-        },
-        {
-          "name": "Bo Peng",
-          "hIndex": 5,
-          "authorId": "2405641662"
         }
       ],
       "affiliations": [],
@@ -3239,7 +3239,7 @@
       "doi": "10.48550/arXiv.2601.03019",
       "arxivId": "2601.03019",
       "pdf": null,
-      "citationCount": 4,
+      "citationCount": 5,
       "referenceCount": 51,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2601.03019",
@@ -3374,7 +3374,7 @@
       "topAuthors": [
         {
           "name": "Sander Land",
-          "hIndex": 6,
+          "hIndex": 7,
           "authorId": "2300370901"
         }
       ],
@@ -4466,7 +4466,7 @@
         },
         {
           "name": "Sander Land",
-          "hIndex": 6,
+          "hIndex": 7,
           "authorId": "2300370901"
         }
       ],
