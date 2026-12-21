@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:16:23.906Z",
+  "updatedAt": "2026-12-21T12:04:04.487Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -36,7 +36,7 @@
       "doi": null,
       "arxivId": "2207.06991",
       "pdf": null,
-      "citationCount": 85,
+      "citationCount": 86,
       "referenceCount": 145,
       "influentialCitationCount": 9,
       "source": "https://www.semanticscholar.org/paper/b82f43182aa7a188c12eb9cb6992b6f82cca2120",
@@ -204,7 +204,7 @@
       "doi": "10.1162/tacl_a_00461",
       "arxivId": "2105.13626",
       "pdf": "https://doi.org/10.1162/tacl_a_00461",
-      "citationCount": 883,
+      "citationCount": 884,
       "referenceCount": 68,
       "influentialCitationCount": 115,
       "source": "https://www.semanticscholar.org/paper/1006d191e9eb5b4dbc35fc0bb389328ddc75cba7",
@@ -1278,7 +1278,7 @@
       "doi": "10.1007/s11063-022-10990-8",
       "arxivId": "2106.07540",
       "pdf": "https://arxiv.org/pdf/2106.07540",
-      "citationCount": 68,
+      "citationCount": 69,
       "referenceCount": 64,
       "influentialCitationCount": 2,
       "source": "https://www.semanticscholar.org/paper/4d6f9558ccfd712e2ef0921a7cb6625698c3cb0c",
@@ -2259,7 +2259,7 @@
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2603.10771",
       "addedAt": "2026-09-14",
-      "score": 9.523809523809524
+      "score": 12.698412698412698
     },
     {
       "id": "999cf59792831e0916e9fcc94d1a549b8dfeeb5f",
@@ -2589,7 +2589,7 @@
       "influentialCitationCount": 0,
       "source": "https://doi.org/10.18653/v1/2026.findings-acl.530",
       "addedAt": "2026-09-14",
-      "score": 7.936507936507936
+      "score": 9.523809523809524
     },
     {
       "id": "f7d3e59f013cbb5553c4699415dd72a87f348057",
@@ -2947,9 +2947,9 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9475,
+      "citationCount": 9478,
       "referenceCount": 40,
-      "influentialCitationCount": 1119,
+      "influentialCitationCount": 1120,
       "source": "https://arxiv.org/abs/1508.07909",
       "addedAt": "2026-09-14",
       "score": 69.84126984126983
@@ -3051,7 +3051,7 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4595,
+      "citationCount": 4598,
       "referenceCount": 16,
       "influentialCitationCount": 290,
       "source": "https://arxiv.org/abs/1808.06226",
@@ -3211,8 +3211,8 @@
       "title": "DNACHUNKER: Learnable Tokenization for DNA Language Models",
       "authors": [
         "Taewon Kim",
-        "Jih-Wan Shin",
-        "Hyomin Kim",
+        "Jihwan Shin",
+        "Hyo-Min Kim",
         "Youngmok Jung",
         "Jonghoon Lee",
         "W. Lee",
@@ -3231,7 +3231,9 @@
           "authorId": "81087377"
         }
       ],
-      "affiliations": [],
+      "affiliations": [
+        "KAIST"
+      ],
       "year": 2026,
       "venue": "arXiv.org",
       "publicationDate": "2026-01-06",
@@ -3434,7 +3436,7 @@
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2511.01380",
       "addedAt": "2026-09-14",
-      "score": 11.11111111111111
+      "score": 19.047619047619047
     },
     {
       "id": "66918630e4b20a5a34cf873f3a63331a2c1be42c",
@@ -3575,7 +3577,7 @@
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2608.30541",
       "addedAt": "2026-09-14",
-      "score": 0
+      "score": 12.698412698412698
     },
     {
       "id": "95462c2e9d2b2e6ee6ccc4a90965683e3fe92ee8",
@@ -3651,7 +3653,7 @@
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2608.25089",
       "addedAt": "2026-09-14",
-      "score": 0
+      "score": 7.936507936507936
     },
     {
       "id": "ff8b225aa2e937fd9ef76220e0722bbdb0b37aa9",
