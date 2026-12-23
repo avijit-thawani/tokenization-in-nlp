@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:47:19.362Z",
+  "updatedAt": "2026-12-23T11:52:13.136Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -36,7 +36,7 @@
       "doi": null,
       "arxivId": "2207.06991",
       "pdf": null,
-      "citationCount": 87,
+      "citationCount": 88,
       "referenceCount": 145,
       "influentialCitationCount": 9,
       "source": "https://www.semanticscholar.org/paper/b82f43182aa7a188c12eb9cb6992b6f82cca2120",
@@ -204,7 +204,7 @@
       "doi": "10.1162/tacl_a_00461",
       "arxivId": "2105.13626",
       "pdf": "https://doi.org/10.1162/tacl_a_00461",
-      "citationCount": 885,
+      "citationCount": 889,
       "referenceCount": 68,
       "influentialCitationCount": 115,
       "source": "https://www.semanticscholar.org/paper/1006d191e9eb5b4dbc35fc0bb389328ddc75cba7",
@@ -319,7 +319,7 @@
       "doi": "10.1162/tacl_a_00448",
       "arxivId": "2103.06874",
       "pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00448/1985933/tacl_a_00448.pdf",
-      "citationCount": 375,
+      "citationCount": 378,
       "referenceCount": 84,
       "influentialCitationCount": 54,
       "source": "https://www.semanticscholar.org/paper/969287b8a96e242793b11f0dbb99ec341228106f",
@@ -481,7 +481,7 @@
       "doi": "10.48550/arXiv.2112.10508",
       "arxivId": "2112.10508",
       "pdf": null,
-      "citationCount": 269,
+      "citationCount": 270,
       "referenceCount": 200,
       "influentialCitationCount": 11,
       "source": "https://www.semanticscholar.org/paper/d617f51833860dc50d202af7f80be71304b2e994",
@@ -536,7 +536,7 @@
       "topAuthors": [
         {
           "name": "Maosong Sun",
-          "hIndex": 103,
+          "hIndex": 102,
           "authorId": "1753344"
         },
         {
@@ -726,7 +726,7 @@
       "topAuthors": [
         {
           "name": "Hinrich Schütze",
-          "hIndex": 72,
+          "hIndex": 71,
           "authorId": "144418438"
         },
         {
@@ -860,7 +860,7 @@
       "doi": "10.1145/3578707",
       "arxivId": "2204.08832",
       "pdf": "https://dl.acm.org/doi/pdf/10.1145/3578707",
-      "citationCount": 172,
+      "citationCount": 173,
       "referenceCount": 68,
       "influentialCitationCount": 13,
       "source": "https://www.semanticscholar.org/paper/2ffacbeeebd3d9e7467610057b4308635a165b6b",
@@ -1070,7 +1070,7 @@
       "topAuthors": [
         {
           "name": "R. Sennrich",
-          "hIndex": 33,
+          "hIndex": 34,
           "authorId": "2066518243"
         },
         {
@@ -1299,7 +1299,7 @@
       "topAuthors": [
         {
           "name": "Gustavo Aguilar",
-          "hIndex": 14,
+          "hIndex": 16,
           "authorId": "46402847"
         },
         {
@@ -1609,7 +1609,7 @@
         },
         {
           "name": "Naman Goyal",
-          "hIndex": 34,
+          "hIndex": 33,
           "authorId": "2519247661"
         }
       ],
@@ -2051,7 +2051,7 @@
       "doi": "10.48550/arXiv.2601.13260",
       "arxivId": "2601.13260",
       "pdf": null,
-      "citationCount": 13,
+      "citationCount": 15,
       "referenceCount": 92,
       "influentialCitationCount": 0,
       "source": "https://arxiv.org/abs/2601.13260",
@@ -2075,7 +2075,7 @@
       "topAuthors": [
         {
           "name": "Noah A. Smith",
-          "hIndex": 117,
+          "hIndex": 126,
           "authorId": "144365875"
         },
         {
@@ -2164,7 +2164,7 @@
         },
         {
           "name": "Luke S. Zettlemoyer",
-          "hIndex": 7,
+          "hIndex": 9,
           "authorId": "2364685144"
         }
       ],
@@ -2197,13 +2197,13 @@
       "topAuthors": [
         {
           "name": "Dan Jurafsky",
-          "hIndex": 122,
+          "hIndex": 121,
           "authorId": "1746807"
         },
         {
-          "name": "Yuval Reif",
-          "hIndex": 5,
-          "authorId": "2219310473"
+          "name": "C. Shani",
+          "hIndex": 7,
+          "authorId": "2600231821"
         }
       ],
       "affiliations": [
@@ -2713,7 +2713,7 @@
         },
         {
           "name": "Myle Ott",
-          "hIndex": 38,
+          "hIndex": 37,
           "authorId": "40511414"
         }
       ],
@@ -2832,9 +2832,9 @@
       "doi": "10.18653/v1/P18-1007",
       "arxivId": "1804.10959",
       "pdf": "https://www.aclweb.org/anthology/P18-1007.pdf",
-      "citationCount": 1526,
+      "citationCount": 1529,
       "referenceCount": 36,
-      "influentialCitationCount": 172,
+      "influentialCitationCount": 173,
       "source": "https://arxiv.org/abs/1804.10959",
       "addedAt": "2026-09-14",
       "score": 98.4126984126984
@@ -2927,7 +2927,7 @@
       "topAuthors": [
         {
           "name": "B. Haddow",
-          "hIndex": 46,
+          "hIndex": 47,
           "authorId": "2259100"
         },
         {
@@ -2947,9 +2947,9 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9483,
+      "citationCount": 9492,
       "referenceCount": 40,
-      "influentialCitationCount": 1121,
+      "influentialCitationCount": 1122,
       "source": "https://arxiv.org/abs/1508.07909",
       "addedAt": "2026-09-14",
       "score": 69.84126984126983
@@ -3051,9 +3051,9 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4601,
+      "citationCount": 4606,
       "referenceCount": 16,
-      "influentialCitationCount": 290,
+      "influentialCitationCount": 291,
       "source": "https://arxiv.org/abs/1808.06226",
       "addedAt": "2026-09-14",
       "score": 46.03174603174603
@@ -3163,7 +3163,7 @@
       "doi": "10.48550/arXiv.2510.21909",
       "arxivId": "2510.21909",
       "pdf": null,
-      "citationCount": 13,
+      "citationCount": 14,
       "referenceCount": 52,
       "influentialCitationCount": 2,
       "source": "https://arxiv.org/abs/2510.21909",
@@ -3269,7 +3269,7 @@
         },
         {
           "name": "Arno Solin",
-          "hIndex": 31,
+          "hIndex": 34,
           "authorId": "145410662"
         }
       ],
@@ -3919,7 +3919,7 @@
       "doi": "10.18653/v1/2023.emnlp-main.854",
       "arxivId": "2305.14280",
       "pdf": "https://aclanthology.org/2023.emnlp-main.854.pdf",
-      "citationCount": 30,
+      "citationCount": 31,
       "referenceCount": 45,
       "influentialCitationCount": 2,
       "source": "Multilingual Pixel Representations for Translation and Effective Cross-lingual Transfer",
@@ -3992,7 +3992,7 @@
       "doi": "10.48550/arXiv.2509.20045",
       "arxivId": "2509.20045",
       "pdf": null,
-      "citationCount": 21,
+      "citationCount": 22,
       "referenceCount": 41,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2509.20045",
@@ -4092,7 +4092,7 @@
       "topAuthors": [
         {
           "name": "Andre Niyongabo Rubungo",
-          "hIndex": 9,
+          "hIndex": 13,
           "authorId": "1988673056"
         },
         {
@@ -4850,7 +4850,7 @@
       "doi": null,
       "arxivId": "2611.32525",
       "pdf": null,
-      "citationCount": 1,
+      "citationCount": 2,
       "referenceCount": 15,
       "influentialCitationCount": 0,
       "source": "What If Chinese Were Latinized? A Counterfactual Study of Script, Tokenization, and Language Modeling",
