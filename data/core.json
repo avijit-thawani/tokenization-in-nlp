@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:40:04.783Z",
+  "updatedAt": "2026-12-29T13:04:36.341Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -204,7 +204,7 @@
       "doi": "10.1162/tacl_a_00461",
       "arxivId": "2105.13626",
       "pdf": "https://doi.org/10.1162/tacl_a_00461",
-      "citationCount": 895,
+      "citationCount": 896,
       "referenceCount": 68,
       "influentialCitationCount": 115,
       "source": "https://www.semanticscholar.org/paper/1006d191e9eb5b4dbc35fc0bb389328ddc75cba7",
@@ -400,7 +400,7 @@
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/ab139e341c005929848a7326f3d44f8a6aa9863c",
       "addedAt": "2026-09-12",
-      "score": 3.1746031746031744
+      "score": 0
     },
     {
       "id": "473921de1b52f98f34f37afd507e57366ff7d1ca",
@@ -639,7 +639,7 @@
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/62ece609555bf833a2afd25ef796d72b5f59e767",
       "addedAt": "2026-09-12",
-      "score": 19.047619047619047
+      "score": 14.285714285714285
     },
     {
       "id": "feeed68c23932fda1cc9f222b5b7690b2ad7e706",
@@ -676,7 +676,7 @@
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/12d2a697f1ee6a63859efe6b288ddb5eb6bd97c1",
       "addedAt": "2026-09-12",
-      "score": 11.11111111111111
+      "score": 9.523809523809524
     },
     {
       "id": "a0568d0bf4cbfcb5a17a20c576dfc421c4ccfb7c",
@@ -713,7 +713,7 @@
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/023fd42f0867a88a2206f906c7f127701058feb6",
       "addedAt": "2026-09-12",
-      "score": 23.809523809523807
+      "score": 17.46031746031746
     },
     {
       "id": "2f07f97563a73d9b691ec6144e4bba25a347ab87",
@@ -908,7 +908,7 @@
       "influentialCitationCount": 2,
       "source": "https://www.semanticscholar.org/paper/17e2977b907aad2532c45185947539e83ac639cd",
       "addedAt": "2026-09-12",
-      "score": 17.46031746031746
+      "score": 12.698412698412698
     },
     {
       "id": "062cfd5cbafa47950a5ebbd306cd0059dfd79f75",
@@ -1625,9 +1625,9 @@
       "doi": "10.48550/arXiv.2301.10472",
       "arxivId": "2301.10472",
       "pdf": "http://arxiv.org/pdf/2301.10472",
-      "citationCount": 141,
+      "citationCount": 142,
       "referenceCount": 37,
-      "influentialCitationCount": 11,
+      "influentialCitationCount": 12,
       "source": "https://www.semanticscholar.org/paper/69b8db33a7ea7366e48c465b6f35a8d7f8f1a3b5",
       "addedAt": "2026-09-12",
       "score": 22.22222222222222
@@ -1663,9 +1663,9 @@
       "doi": "10.48550/arXiv.2302.09207",
       "arxivId": "2302.09207",
       "pdf": "https://arxiv.org/pdf/2302.09207",
-      "citationCount": 7,
+      "citationCount": 8,
       "referenceCount": 43,
-      "influentialCitationCount": 0,
+      "influentialCitationCount": 1,
       "source": "https://www.semanticscholar.org/paper/d0ab27cfc259fde800e661a714879357714769d5",
       "addedAt": "2026-09-12",
       "score": 4.761904761904762
@@ -1741,7 +1741,7 @@
       "doi": "10.48550/arXiv.2305.07185",
       "arxivId": "2305.07185",
       "pdf": "http://arxiv.org/pdf/2305.07185",
-      "citationCount": 230,
+      "citationCount": 231,
       "referenceCount": 47,
       "influentialCitationCount": 11,
       "source": "https://www.semanticscholar.org/paper/412e266cddfd87c79087a88ba1e4d11b89a45a13",
@@ -1780,12 +1780,12 @@
       "doi": "10.18653/v1/2022.acl-long.470",
       "arxivId": null,
       "pdf": "https://aclanthology.org/2022.acl-long.470.pdf",
-      "citationCount": 6,
+      "citationCount": 7,
       "referenceCount": 79,
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/cde3d57c8f38e5dfb50edbb31faf02c23f1507fe",
       "addedAt": "2026-09-12",
-      "score": 9.523809523809524
+      "score": 6.349206349206349
     },
     {
       "id": "674265c672777b6d10d5455adc58a6cacb0d0cfe",
@@ -1823,7 +1823,7 @@
       "influentialCitationCount": 0,
       "source": "https://www.semanticscholar.org/paper/674265c672777b6d10d5455adc58a6cacb0d0cfe",
       "addedAt": "2026-09-12",
-      "score": 7.936507936507936
+      "score": 6.349206349206349
     },
     {
       "id": "5917ba80a905aeba41487f7dcdb8b885f18689f5",
@@ -2832,7 +2832,7 @@
       "doi": "10.18653/v1/P18-1007",
       "arxivId": "1804.10959",
       "pdf": "https://www.aclweb.org/anthology/P18-1007.pdf",
-      "citationCount": 1535,
+      "citationCount": 1536,
       "referenceCount": 36,
       "influentialCitationCount": 173,
       "source": "https://arxiv.org/abs/1804.10959",
@@ -2947,12 +2947,12 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9523,
+      "citationCount": 9531,
       "referenceCount": 40,
       "influentialCitationCount": 1124,
       "source": "https://arxiv.org/abs/1508.07909",
       "addedAt": "2026-09-14",
-      "score": 69.84126984126983
+      "score": 68.25396825396825
     },
     {
       "id": "205cc15fca6963b355e4c071071368e874ee103e",
@@ -3051,7 +3051,7 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4622,
+      "citationCount": 4626,
       "referenceCount": 16,
       "influentialCitationCount": 291,
       "source": "https://arxiv.org/abs/1808.06226",
@@ -3879,7 +3879,7 @@
       "doi": "10.18653/v1/2023.emnlp-main.71",
       "arxivId": "2311.18034",
       "pdf": "https://aclanthology.org/2023.emnlp-main.71.pdf",
-      "citationCount": 29,
+      "citationCount": 30,
       "referenceCount": 31,
       "influentialCitationCount": 1,
       "source": "Hyperpolyglot LLMs: Cross-Lingual Interpretability in Token Embeddings",
