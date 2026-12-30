@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:04:36.341Z",
+  "updatedAt": "2026-12-30T12:00:57.096Z",
   "core": [
     {
       "id": "23f4b6432b74e5db05da04e354341807f5044f7e",
@@ -36,7 +36,7 @@
       "doi": null,
       "arxivId": "2207.06991",
       "pdf": null,
-      "citationCount": 89,
+      "citationCount": 90,
       "referenceCount": 145,
       "influentialCitationCount": 9,
       "source": "https://www.semanticscholar.org/paper/b82f43182aa7a188c12eb9cb6992b6f82cca2120",
@@ -204,7 +204,7 @@
       "doi": "10.1162/tacl_a_00461",
       "arxivId": "2105.13626",
       "pdf": "https://doi.org/10.1162/tacl_a_00461",
-      "citationCount": 896,
+      "citationCount": 897,
       "referenceCount": 68,
       "influentialCitationCount": 115,
       "source": "https://www.semanticscholar.org/paper/1006d191e9eb5b4dbc35fc0bb389328ddc75cba7",
@@ -339,7 +339,7 @@
       "topAuthors": [
         {
           "name": "Graham Neubig",
-          "hIndex": 96,
+          "hIndex": 97,
           "authorId": "1700325"
         },
         {
@@ -556,7 +556,7 @@
       "doi": "10.1162/tacl_a_00560",
       "arxivId": "2106.00400",
       "pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00560/2102899/tacl_a_00560.pdf",
-      "citationCount": 21,
+      "citationCount": 22,
       "referenceCount": 61,
       "influentialCitationCount": 1,
       "source": "https://www.semanticscholar.org/paper/f332a615c33c69f54dfcb9a8b14f96e8b5725def",
@@ -860,7 +860,7 @@
       "doi": "10.1145/3578707",
       "arxivId": "2204.08832",
       "pdf": "https://dl.acm.org/doi/pdf/10.1145/3578707",
-      "citationCount": 180,
+      "citationCount": 181,
       "referenceCount": 68,
       "influentialCitationCount": 15,
       "source": "https://www.semanticscholar.org/paper/2ffacbeeebd3d9e7467610057b4308635a165b6b",
@@ -1146,7 +1146,7 @@
       "topAuthors": [
         {
           "name": "Graham Neubig",
-          "hIndex": 96,
+          "hIndex": 97,
           "authorId": "1700325"
         },
         {
@@ -1183,7 +1183,7 @@
       "topAuthors": [
         {
           "name": "Kyle Mahowald",
-          "hIndex": 26,
+          "hIndex": 25,
           "authorId": "2412497"
         },
         {
@@ -1203,7 +1203,7 @@
       "doi": "10.48550/arXiv.2206.02608",
       "arxivId": "2206.02608",
       "pdf": "http://arxiv.org/pdf/2206.02608",
-      "citationCount": 56,
+      "citationCount": 57,
       "referenceCount": 82,
       "influentialCitationCount": 3,
       "source": "https://www.semanticscholar.org/paper/9a1a9ae2fc2911f1f275702bef38aa8f79c86986",
@@ -2832,7 +2832,7 @@
       "doi": "10.18653/v1/P18-1007",
       "arxivId": "1804.10959",
       "pdf": "https://www.aclweb.org/anthology/P18-1007.pdf",
-      "citationCount": 1536,
+      "citationCount": 1537,
       "referenceCount": 36,
       "influentialCitationCount": 173,
       "source": "https://arxiv.org/abs/1804.10959",
@@ -2947,7 +2947,7 @@
       "doi": "10.18653/v1/P16-1162",
       "arxivId": "1508.07909",
       "pdf": "https://www.aclweb.org/anthology/P16-1162.pdf",
-      "citationCount": 9531,
+      "citationCount": 9535,
       "referenceCount": 40,
       "influentialCitationCount": 1124,
       "source": "https://arxiv.org/abs/1508.07909",
@@ -3051,7 +3051,7 @@
       "doi": "10.18653/v1/D18-2012",
       "arxivId": "1808.06226",
       "pdf": "https://www.aclweb.org/anthology/D18-2012.pdf",
-      "citationCount": 4626,
+      "citationCount": 4631,
       "referenceCount": 16,
       "influentialCitationCount": 291,
       "source": "https://arxiv.org/abs/1808.06226",
@@ -3216,7 +3216,7 @@
         "Youngmok Jung",
         "Jonghoon Lee",
         "W. Lee",
-        "Sungsoo Ahn",
+        "Sung-Soo Ahn",
         "Insu Han"
       ],
       "topAuthors": [
@@ -4253,7 +4253,7 @@
       "doi": "10.48550/arXiv.2608.26449",
       "arxivId": "2608.26449",
       "pdf": null,
-      "citationCount": 5,
+      "citationCount": 6,
       "referenceCount": 31,
       "influentialCitationCount": 1,
       "source": "https://arxiv.org/abs/2608.26449",
@@ -4778,7 +4778,7 @@
       "doi": "10.1080/0950236X.2021.1889829",
       "arxivId": null,
       "pdf": null,
-      "citationCount": 62,
+      "citationCount": 63,
       "referenceCount": 26,
       "influentialCitationCount": 3,
       "source": "What Do We Talk About When We Talk About Tokenization?",
