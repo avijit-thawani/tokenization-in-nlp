@@ -1,26 +1,46 @@
 {
   "window": "past month",
-  "proposedAt": "2026-09-23T14:54:11.490Z",
+  "proposedAt": "2027-01-02T11:36:59.272Z",
   "papers": [
     {
-      "id": "094a34f5d91455b67cb65da477912b76fcf92aab",
-      "link": "https://arxiv.org/abs/2609.05022",
-      "title": "MoirfEolas and Cr\\'iochScore: Developing Resources for and the Evaluation of Tokenization Alignment with Irish Morphology"
+      "id": "8602b8efc5696721b9c081b9b50bd09683623db4",
+      "link": "https://arxiv.org/abs/2612.38076",
+      "title": "ParalleLM: Parallel Training Does Not Guarantee Parallel Learning Across Languages"
     },
     {
-      "id": "eeec59a39c5ed0d7d65b07cccaaba87c1e36cfe4",
-      "link": "https://arxiv.org/abs/2609.01151",
-      "title": "Subword Segmental BabyLMs: Learning to Tokenise for Sample-Efficient Pretraining"
+      "id": "e76fe2829593da36848a9daa77cf5ba3080b757e",
+      "link": "https://arxiv.org/abs/2612.26601",
+      "title": "Implicit Neural Tokenizers"
     },
     {
-      "id": "6bc2b78827134ed7c62321b4e18f026f2ec7691f",
-      "link": "https://arxiv.org/abs/2608.27658",
-      "title": "When Tokenizers Fail: Byte-Level Chunking for Zero-Shot Transfer to Low-Resource Languages"
+      "id": "111faa60e6386ee8286782be066191b062aaa862",
+      "link": "https://arxiv.org/abs/2612.19027",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models"
     },
     {
-      "id": "ddfe9c9bb77816ab10d60001636ddd32ab4e0ef8",
-      "link": "https://arxiv.org/abs/2608.26449",
-      "title": "Vowel Signs Are Not Letters: A Pre-tokenization Ceiling on Multilingual Tokenizer Fertility"
+      "id": "9af8b859022a0c905d90161e34a647c2c3c5052f",
+      "link": "https://arxiv.org/abs/2612.35311",
+      "title": "TOFU: Tokens or Fragments of UTF-8? Inspecting Tokenizer Vocabularies at the Byte Level"
+    },
+    {
+      "id": "4300aed87e99c195fcb1dbd29f32ee477e144eed",
+      "link": "https://arxiv.org/abs/2612.33806",
+      "title": "Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary"
+    },
+    {
+      "id": "cfabc386463154f1926efaed357efb090be2df86",
+      "link": "https://arxiv.org/abs/2612.28351",
+      "title": "From Linguistic Information Density to Pretraining Efficiency: Evidence from Chinese-English Parallel Texts"
+    },
+    {
+      "id": "638e6e81d45ff074d1910cf6e25c3698cd334962",
+      "link": "https://arxiv.org/abs/2612.31336",
+      "title": "Design Debt in Neural Retrieval: Encoders Should Read Like BM25"
+    },
+    {
+      "id": "c3f79f47c71e5b8b108d38c51d59c4d1e4ebf1e8",
+      "link": "https://arxiv.org/abs/2612.12935",
+      "title": "Syllable-based Tokenization Improves Robustness for Atypical Speech"
     }
   ]
 }
